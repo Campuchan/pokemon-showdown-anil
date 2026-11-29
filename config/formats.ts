@@ -23,11 +23,11 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	///////////////////////////////////////////////////////////////////
 
 	{
-		section: "Polla gorda",
+		section: "Formato oficial",
 	},
 	{
 		name: "Torneo",
-		section: "Polla gorda",
+		section: "Formato oficial",
 		mod: 'gen9',
 		ruleset: ['Team Preview', 'Terastal Clause', 'HP Percentage Mod', 'Cancel Mod', 'Sleep Clause Mod', 'Adjust Level Down = 50', 'Force Open Team Sheets'],
 		onValidateTeam(team) {
@@ -37,7 +37,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "Torneo dobles",
-		section: "Polla gorda",
+		section: "Formato oficial",
 		mod: 'gen9',
 		gameType: 'doubles',
 		ruleset: ['Team Preview', 'Terastal Clause', 'HP Percentage Mod', 'Cancel Mod', 'Sleep Clause Mod', 'Adjust Level Down = 50', 'Picked Team Size = 4', 'VGC Timer', 'Force Open Team Sheets'],
