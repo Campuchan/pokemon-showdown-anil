@@ -8208,6 +8208,19 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		gen: 6,
 		isNonstandard: "Past",
 	},
+	
+	cinderecita: {
+		name: "Cinderecita",
+		spritenum: 584,
+		megaStone: { "Cinderace": "Cinderace-Mega" },
+		itemUser: ["Cinderace"],
+		onTakeItem(item, source) {
+			return !item.megaStone?.[source.baseSpecies.baseSpecies];
+		},
+		num: 659,
+		gen: 6,
+		isNonstandard: "Past",
+	},
 
 	butterfreeita: {
 		name: "Butterfreeita",
