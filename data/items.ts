@@ -8272,6 +8272,19 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		isNonstandard: "Future",
 	},
 
+	rillabomita: {
+		name: "Rillabomita",
+		spritenum: 558,
+		megaStone: { "Rillaboom": "Rillaboom-Mega" },
+		itemUser: ["Rillaboom"],
+		onTakeItem(item, source) {
+			return !item.megaStone?.[source.baseSpecies.baseSpecies];
+		},
+		num: 2575,
+		gen: 9,
+		isNonstandard: "Future",
+	},
+
 	cinderecita: {
 		name: "Cinderecita",
 		spritenum: 608,
