@@ -15750,8 +15750,8 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		canGigantamax: "G-Max Drum Solo",
 	},
 	rillaboommega: {
-		num: 815,
-		name: "Rillaboom-Mega",
+		num: 812,
+		name: "Rillaboom-Gmax",
 		baseSpecies: "Rillaboom",
 		forme: "Mega",
 		types: ["Grass"],
