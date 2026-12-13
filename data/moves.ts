@@ -1430,7 +1430,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	blazekick: {
 		num: 299,
 		accuracy: 90,
-		basePower: 85,
+		basePower: 90,
 		category: "Physical",
 		name: "Blaze Kick",
 		pp: 10,
