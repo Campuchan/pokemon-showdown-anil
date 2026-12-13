@@ -6460,8 +6460,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	geargrind: {
 		num: 544,
-		accuracy: 85,
-		basePower: 50,
+		accuracy: 90,
+		basePower: 55,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Gear Grind",
