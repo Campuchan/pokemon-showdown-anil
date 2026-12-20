@@ -8298,19 +8298,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		isNonstandard: "Future",
 	},
 
-	cinderecita: {
-		name: "Cinderecita",
-		spritenum: 608,
-		megaStone: { "Cinderace": "Cinderace-Mega" },
-		itemUser: ["Cinderace"],
-		onTakeItem(item, source) {
-			return !item.megaStone?.[source.baseSpecies.baseSpecies];
-		},
-		num: 2659,
-		gen: 9,
-		isNonstandard: "Future",
-	},
-
 	drednawita: {
 		name: "Drednawita",
 		spritenum: 608,

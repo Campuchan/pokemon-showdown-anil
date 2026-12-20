@@ -114,6 +114,10 @@ export interface PokemonSet {
 	 * Tera Type
 	 */
 	teraType?: string;
+	/** Custom ability to apply after Mega Evolution */
+	megaAbility?: string;
+	/** Custom types (popopopoteito) */
+	customTypes?: string;
 }
 
 export const Teams = new class Teams {
@@ -326,17 +330,19 @@ export const Teams = new class Teams {
 			j = buf.indexOf(']', i);
 			let misc;
 			if (j < 0) {
-				if (i < buf.length) misc = buf.substring(i).split(',', 6);
+				if (i < buf.length) misc = buf.substring(i).split(',', 8);
 			} else {
-				if (i !== j) misc = buf.substring(i, j).split(',', 6);
+				if (i !== j) misc = buf.substring(i, j).split(',', 8);
 			}
 			if (misc) {
-				set.happiness = (misc[0] ? Number(misc[0]) : 255);
-				set.hpType = misc[1] || '';
-				set.pokeball = this.unpackName(misc[2] || '', Dex.items);
-				set.gigantamax = !!misc[3];
-				set.dynamaxLevel = (misc[4] ? Number(misc[4]) : 10);
-				set.teraType = misc[5];
+				set.happiness = (misc[0] ? Number(misc[0]) : undefined);
+				set.hpType = misc[1] || undefined;
+				set.pokeball = misc[2] || undefined;
+				set.gigantamax = !!misc[3] || undefined;
+				set.dynamaxLevel = (misc[4] ? Number(misc[4]) : undefined);
+				set.teraType = misc[5] || undefined;
+				set.megaAbility = misc[6] ? Dex.abilities.get(misc[6]).name : undefined;
+				set.customTypes = misc[7] || undefined;
 			}
 			if (j < 0) break;
 			i = j + 1;
